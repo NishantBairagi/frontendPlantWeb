@@ -11,8 +11,8 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav>
-      <div className="max-w-7xl mx-auto flex justify-between items-center px-8 py-4 h-20 bg-black">
+    <nav className="relative z-99 ">
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-8 py-4 h-20 ">
         <div className="flex items-center mt-6">
           <img src={logo} alt="Logo" className="h-10 w-full" />
         </div>
@@ -61,7 +61,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="mobile-menu">
+        <div className="absolute right-2 mobile-menu">
           <ul>
             <li><a href="#">Home</a></li>
 

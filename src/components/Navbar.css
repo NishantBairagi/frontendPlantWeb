@@ -12,10 +12,11 @@
 }
 .mobile-menu {
     display: flex;
-    justify-content: end;
-    background: black;
+    justify-content: center;
+    background-color: #0a5a1e6a;
     color: white;
     padding: 20px;
+    width: 10em;
 }
 
 .mobile-menu ul {
@@ -61,7 +62,7 @@
 }
 
 .plant-dropdown option {
-    background: black;
+   
     color: white;
 }
 @media (max-width:786px){

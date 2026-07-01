@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Navbar from './components/Navbar';
-
+import Home from './pages/Home';
 
 function App() {
   
@@ -11,9 +11,10 @@ function App() {
     //     Tailwind CSS is Working! 🌿
     //   </h1>
     // </div>
-    <div>
-       <Navbar/>
-    </div>
+    // <div>
+    //    <Navbar/>
+    // </div>
+    <Home/>
    
   );
 }
